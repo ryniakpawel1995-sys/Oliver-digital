@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOIR DETAILING | Car Care Studio</title>
+<meta name="description" content="NOIR DETAILING – profesjonalny detailing samochodowy, korekta lakieru i powłoki ceramiczne.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{--bg:#101010;--surface:#191919;--gold:#c9a56a;--white:#f5f2ed;--muted:#aaa49b;--line:rgba(255,255,255,.12)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--white);font-family:'DM Sans',sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.container{width:min(1160px,90%);margin:auto}
+header{position:absolute;top:0;left:0;width:100%;z-index:5;border-bottom:1px solid var(--line)}
+.nav{height:88px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:'Manrope',sans-serif;font-size:23px;font-weight:800;letter-spacing:3px}
+.logo span{color:var(--gold)}
+.nav-links{display:flex;gap:30px;font-size:12px;color:#ddd}
+.nav-links a:hover{color:var(--gold)}
+.nav-button{border:1px solid var(--gold);padding:11px 18px;color:var(--gold);font-size:11px;letter-spacing:1px}
+.hero{min-height:780px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(0,0,0,.94),rgba(0,0,0,.56) 55%,rgba(0,0,0,.18)),linear-gradient(0deg,#101010 0%,transparent 35%),url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=2000&q=85') center/cover}
+.hero-content{max-width:720px;padding-top:100px}
+.eyebrow{font-size:11px;letter-spacing:3px;color:var(--gold);font-weight:700;margin-bottom:22px;text-transform:uppercase}
+h1,h2,h3{font-family:'Manrope',sans-serif}
+h1{font-size:clamp(44px,7vw,82px);line-height:1.04;letter-spacing:-3px;margin-bottom:25px}
+h1 span,h2 span{color:var(--gold)}
+.hero p{color:#d0cbc3;max-width:520px;font-size:16px;margin-bottom:35px}
+.button{display:inline-block;background:var(--gold);color:#15120e;padding:15px 25px;font-size:11px;font-weight:800;letter-spacing:1px;transition:.25s}
+.button:hover{background:#e0c18f;transform:translateY(-3px)}
+.hero-note{margin-top:70px;padding-top:20px;border-top:1px solid var(--line);display:flex;gap:45px}
+.hero-note strong{display:block;font-size:22px;font-family:'Manrope'}
+.hero-note small{color:var(--muted);font-size:10px;letter-spacing:1px;text-transform:uppercase}
+section{padding:105px 0}
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.section-title{font-size:clamp(32px,4vw,48px);line-height:1.16;letter-spacing:-1.5px;margin-bottom:23px}
+.copy{color:var(--muted);font-size:14px;margin-bottom:16px}
+.intro-image{min-height:440px;background:url('https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=1200&q=85') center/cover}
+.services{background:var(--surface)}
+.section-heading{max-width:650px;margin-bottom:48px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#111;padding:32px 27px;border:1px solid var(--line);transition:.25s}
+.card:hover{border-color:var(--gold);transform:translateY(-5px)}
+.card-number{color:var(--gold);font-size:11px;letter-spacing:2px}
+.card h3{font-size:20px;margin:27px 0 12px}
+.card p{color:var(--muted);font-size:13px}
+.gallery{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:230px 230px;gap:16px}
+.gallery div{background-size:cover;background-position:center}
+.gallery div:first-child{grid-row:1/3;background-image:url('https://images.unsplash.com/photo-1613214150384-2f2c8a9e3f1d?auto=format&fit=crop&w=1200&q=85')}
+.gallery div:nth-child(2){background-image:url('https://images.unsplash.com/photo-1605164599901-3d5b7c5c6e8b?auto=format&fit=crop&w=1000&q=85')}
+.gallery div:nth-child(3){background-image:url('https://images.unsplash.com/photo-1600705722908-bab9d6c6d9d4?auto=format&fit=crop&w=1000&q=85')}
+.process{background:var(--surface)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.step{border-top:1px solid var(--gold);padding-top:22px}
+.step span{color:var(--gold);font-size:11px;letter-spacing:2px}
+.step h3{font-size:21px;margin:17px 0 10px}
+.step p{color:var(--muted);font-size:13px}
+.contact{text-align:center;background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.85)),url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1800&q=85') center/cover}
+.contact .section-title{max-width:650px;margin:0 auto 20px}
+.contact p{color:#ccc;margin-bottom:30px}
+footer{border-top:1px solid var(--line);padding:28px 0}
+.footer{display:flex;justify-content:space-between;align-items:center;gap:20px}
+footer p{font-size:11px;color:var(--muted)}
+@media(max-width:800px){.nav{height:75px}.nav-links{gap:12px;font-size:10px}.nav-button{display:none}.hero{min-height:700px}.intro-grid{grid-template-columns:1fr;gap:30px}.cards,.steps{grid-template-columns:1fr}.intro-image{min-height:320px}.gallery{grid-template-columns:1fr;grid-template-rows:260px 190px 190px}.gallery div:first-child{grid-row:auto}}
+@media(max-width:480px){.logo{font-size:18px}.nav-links{gap:9px;font-size:9px}h1{letter-spacing:-1.5px}.hero-note{gap:22px}section{padding:75px 0}.footer{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<div class="container nav">
+<a class="logo" href="#">NOIR<span>.</span></a>
+<nav class="nav-links">
+<a href="#about">O NAS</a>
+<a href="#services">USŁUGI</a>
+<a href="#gallery">GALERIA</a>
+<a href="#contact">KONTAKT</a>
+</nav>
+<a class="nav-button" href="#contact">UMÓW WIZYTĘ</a>
+</div>
+</header>
+<main>
+<section class="hero">
+<div class="container">
+<div class="hero-content">
+<div class="eyebrow">NOIR DETAILING / CAR CARE STUDIO</div>
+<h1>Perfekcja tkwi<br>w <span>detalach.</span></h1>
+<p>Profesjonalna pielęgnacja samochodów, która przywraca lakierowi głębię, podkreśla charakter auta i chroni jego wygląd na dłużej.</p>
+<a class="button" href="#services">POZNAJ NASZE USŁUGI →</a>
+<div class="hero-note">
+<div><strong>01</strong><small>Precyzja</small></div>
+<div><strong>02</strong><small>Ochrona</small></div>
+<div><strong>03</strong><small>Perfekcja</small></div>
+</div>
+</div>
+</div>
+</section>
+<section id="about">
+<div class="container intro-grid">
+<div>
+<div class="eyebrow">NASZA FILOZOFIA</div>
+<h2 class="section-title">Samochód zasługuje na coś <span>więcej.</span></h2>
+<p class="copy">Detailing to nie zwykłe mycie. To precyzyjna pielęgnacja, dbałość o każdy element i świadoma ochrona samochodu.</p>
+<p class="copy">W NOIR stawiamy na staranność, odpowiednio dobrane metody i jakość widoczną w każdym detalu.</p>
+</div>
+<div class="intro-image"></div>
+</div>
+</section>
+<section class="services" id="services">
+<div class="container">
+<div class="section-heading">
+<div class="eyebrow">NASZA OFERTA</div>
+<h2 class="section-title">Kompleksowa pielęgnacja.<br><span>Bez kompromisów.</span></h2>
+<p class="copy">Każdy samochód wymaga indywidualnego podejścia. Wybierz zakres pielęgnacji dopasowany do swoich potrzeb.</p>
+</div>
+<div class="cards">
+<article class="card"><div class="card-number">01 / LAKIER</div><h3>Korekta lakieru</h3><p>Przywracanie głębi koloru, poprawa połysku i redukcja widocznych niedoskonałości lakieru.</p></article>
+<article class="card"><div class="card-number">02 / OCHRONA</div><h3>Powłoki ceramiczne</h3><p>Zaawansowana ochrona powierzchni lakieru i łatwiejsza codzienna pielęgnacja samochodu.</p></article>
+<article class="card"><div class="card-number">03 / WNĘTRZE</div><h3>Detailing wnętrza</h3><p>Dokładne czyszczenie, pielęgnacja tapicerki i odświeżenie przestrzeni wewnątrz auta.</p></article>
+</div>
+</div>
+</section>
+<section id="gallery">
+<div class="container">
+<div class="section-heading">
+<div class="eyebrow">STREFA DETAILINGU</div>
+<h2 class="section-title">Liczy się każdy <span>detal.</span></h2>
+<p class="copy">Estetyka, precyzja i dbałość o wykończenie.</p>
+</div>
+<div class="gallery"><div></div><div></div><div></div></div>
+</div>
+</section>
+<section class="process">
+<div class="container">
+<div class="section-heading">
+<div class="eyebrow">NASZ PROCES</div>
+<h2 class="section-title">Twój samochód.<br><span>Nasza precyzja.</span></h2>
+</div>
+<div class="steps">
+<div class="step"><span>ETAP 01</span><h3>Konsultacja</h3><p>Poznajemy stan samochodu i ustalamy oczekiwany efekt.</p></div>
+<div class="step"><span>ETAP 02</span><h3>Dobór usługi</h3><p>Proponujemy odpowiedni zakres prac i sposób pielęgnacji.</p></div>
+<div class="step"><span>ETAP 03</span><h3>Realizacja</h3><p>Pracujemy nad każdym detalem, dbając o staranne wykończenie.</p></div>
+</div>
+</div>
+</section>
+<section class="contact" id="contact">
+<div class="container">
+<div class="eyebrow">CZAS NA ZMIANĘ</div>
+<h2 class="section-title">Twój samochód może wyglądać <span>wyjątkowo.</span></h2>
+<p>Skontaktuj się z nami i zapytaj o indywidualną wycenę.</p>
+<a class="button" href="mailto:kontakt@example.com">ZAPYTAJ O WYCENĘ →</a>
+</div>
+</section>
+</main>
+<footer>
+<div class="container footer">
+<a class="logo" href="#">NOIR<span>.</span></a>
+<p>© 2027 NOIR DETAILING · Projekt demonstracyjny OLIVER DIGITAL</p>
+</div>
+</footer>
+</body>
+</html>
