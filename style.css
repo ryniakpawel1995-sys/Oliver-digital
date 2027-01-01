@@ -320,3 +320,73 @@ nav a:hover {
     min-height: 220px;
   }
 }
+
+/* PORTFOLIO – OLIVER DIGITAL */
+
+.portfolio {
+  padding: 110px 0;
+  background: #111318;
+}
+
+.portfolio .eyebrow {
+  color: #A3E635;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.portfolio h2 {
+  color: #F4F4F1;
+  font-size: clamp(36px, 6vw, 58px);
+  line-height: 1.1;
+  margin-bottom: 45px;
+}
+
+.project-card {
+  background: linear-gradient(135deg, #202630, #171B22);
+  border: 1px solid rgba(163, 230, 53, 0.2);
+  border-radius: 18px;
+  padding: 55px;
+  max-width: 850px;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  border-color: #A3E635;
+}
+
+.project-info .eyebrow {
+  margin-bottom: 22px;
+}
+
+.project-info h3 {
+  color: #F4F4F1;
+  font-size: clamp(28px, 5vw, 42px);
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+}
+
+.project-info p {
+  color: #AEB4BE;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 600px;
+  margin-bottom: 30px;
+}
+
+.project-info .button-primary {
+  display: inline-block;
+  text-decoration: none;
+}
+
+@media (max-width: 600px) {
+  .portfolio {
+    padding: 75px 0;
+  }
+
+  .project-card {
+    padding: 28px 22px;
+  }
+}
